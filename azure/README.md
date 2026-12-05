@@ -15,8 +15,9 @@ Microsoft Azureの実務観点での整理。Entra ID（旧Azure AD）を中心�
 | ストレージ | [storage.md](storage.md) | Blob Storage、Files、Managed Disks |
 | Application Gateway | [agw.md](agw.md) | L7ロードバランサー、WAF、AGIC連携 |
 | AVD | [avd.md](avd.md) | Azure Virtual Desktop（仮想デスクトップ基盤） |
+| Defender for Cloud | [defender-for-cloud.md](defender-for-cloud.md) | CSPM、ワークロード保護プラン、JIT、マルチクラウド接続、SC-500対策 |
 | ガバナンス | [governance.md](governance.md) | Azure Policy、Blueprints、管理グループ、コスト管理 |
-| 資格 | [certifications/](certifications/README.md) | AZ-900 / AZ-104 / AZ-305 / AZ-400 |
+| 資格 | [certifications/](certifications/README.md) | AZ-900 / AZ-104 / AZ-305 / AZ-400 / SC-500 |
 
 ## 設計ポイント
 
